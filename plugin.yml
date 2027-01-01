@@ -1,0 +1,11 @@
+name: Relicfall
+version: 1.0.0
+main: relicfall.Relicfall
+api-version: '1.21.4'
+commands:
+  relic:
+    description: Relicfall menu and admin tools
+    aliases: [relics]
+permissions:
+  relicfall.admin:
+    default: op

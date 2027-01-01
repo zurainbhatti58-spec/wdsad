@@ -1,0 +1,126 @@
+# Edit, then /relic reload. Times are seconds; damage is in half-hearts.
+# Types: DASH SLAM BEAM NOVA PULL BARRIER BLINK STORM DRAIN LEAP
+max-forges-per-relic: 1   # 0 = unlimited
+forge-seconds: 6
+disabled-worlds: []
+relics:
+  sunbrand:
+    name: "&6&lSunbrand"
+    material: NETHERITE_SWORD
+    model: sunbrand
+    rarity: Mythic
+    lore: "A blade that never cooled."
+    glint: false
+    attack-damage: 9
+    attack-speed: 1.6
+    recipe:
+      BLAZE_ROD: 16
+      NETHERITE_INGOT: 2
+    abilities:
+      primary: {name: "Solar Lance", type: BEAM, description: "Fire a searing ray.", enabled: true, damage: 7, radius: 0, range: 18, cooldown: 8, duration: 4, power: 1.5, effect: "", amplifier: 0, color: "FF9A1F", particle: FLAME, sound: "minecraft:entity.blaze.shoot"}
+      secondary: {name: "Flare Dash", type: DASH, description: "Charge through enemies.", enabled: true, damage: 5, radius: 2, range: 0, cooldown: 12, duration: 4, power: 1.5, effect: "", amplifier: 0, color: "FF9A1F", particle: FLAME, sound: "minecraft:item.firecharge.use"}
+  rimehook:
+    name: "&b&lRimehook"
+    material: NETHERITE_HOE
+    model: rimehook
+    rarity: Mythic
+    lore: "The harvest of a long winter."
+    glint: false
+    attack-damage: 8
+    attack-speed: 1.4
+    recipe:
+      BLUE_ICE: 64
+      DIAMOND: 12
+    abilities:
+      primary: {name: "Frost Nova", type: NOVA, description: "Freeze everything around you.", enabled: true, damage: 5, radius: 6, range: 0, cooldown: 14, duration: 4, power: 1.5, effect: "slowness", amplifier: 0, color: "6FE3FF", particle: SNOWFLAKE, sound: "minecraft:block.glass.break"}
+      secondary: {name: "Reaping Pull", type: PULL, description: "Drag foes to you.", enabled: true, damage: 3, radius: 8, range: 0, cooldown: 18, duration: 4, power: 1.5, effect: "weakness", amplifier: 0, color: "6FE3FF", particle: SNOWFLAKE, sound: "minecraft:entity.player.attack.sweep"}
+  quakemaul:
+    name: "&2&lQuakemaul"
+    material: NETHERITE_AXE
+    model: quakemaul
+    rarity: Legendary
+    lore: "The ground remembers it."
+    glint: false
+    attack-damage: 10
+    attack-speed: 0.9
+    recipe:
+      OBSIDIAN: 32
+      IRON_BLOCK: 16
+    abilities:
+      primary: {name: "Earthbreaker", type: SLAM, description: "Hop and crush the ground.", enabled: true, damage: 8, radius: 6, range: 0, cooldown: 14, duration: 4, power: 1.5, effect: "", amplifier: 0, color: "8FCB4A", particle: CRIT, sound: "minecraft:entity.generic.explode"}
+      secondary: {name: "Stoneskin", type: BARRIER, description: "Gain absorption and resistance.", enabled: true, damage: 0, radius: 0, range: 0, cooldown: 30, duration: 6, power: 2, effect: "", amplifier: 0, color: "8FCB4A", particle: CRIT, sound: "minecraft:block.anvil.land"}
+  duskfang:
+    name: "&5&lDuskfang"
+    material: NETHERITE_SWORD
+    model: duskfang
+    rarity: Legendary
+    lore: "It arrives before you do."
+    glint: false
+    attack-damage: 7
+    attack-speed: 2.2
+    recipe:
+      ENDER_PEARL: 16
+      ECHO_SHARD: 4
+    abilities:
+      primary: {name: "Shadowstep", type: BLINK, description: "Appear behind your target.", enabled: true, damage: 6, radius: 0, range: 14, cooldown: 10, duration: 4, power: 1.5, effect: "blindness", amplifier: 0, color: "B25CFF", particle: PORTAL, sound: "minecraft:entity.enderman.teleport"}
+      secondary: {name: "Night Flurry", type: DASH, description: "A quick cutting rush.", enabled: true, damage: 4, radius: 2, range: 0, cooldown: 8, duration: 4, power: 1.5, effect: "", amplifier: 0, color: "B25CFF", particle: PORTAL, sound: "minecraft:entity.phantom.bite"}
+  tempest_pike:
+    name: "&e&lTempest Pike"
+    material: TRIDENT
+    model: tempest_pike
+    rarity: Mythic
+    lore: "Thunder on a stick."
+    glint: false
+    attack-damage: 9
+    attack-speed: 1.1
+    recipe:
+      LIGHTNING_ROD: 8
+      PRISMARINE_CRYSTALS: 32
+    abilities:
+      primary: {name: "Skybreak", type: STORM, description: "Call lightning on nearby foes.", enabled: true, damage: 7, radius: 7, range: 0, cooldown: 20, duration: 4, power: 1.5, effect: "glowing", amplifier: 0, color: "FFE84D", particle: ELECTRIC_SPARK, sound: "minecraft:item.trident.thunder"}
+      secondary: {name: "Updraft", type: LEAP, description: "Launch into the sky.", enabled: true, damage: 0, radius: 0, range: 0, cooldown: 12, duration: 4, power: 1.5, effect: "", amplifier: 0, color: "FFE84D", particle: CLOUD, sound: "minecraft:item.trident.riptide_1"}
+  bloodbloom:
+    name: "&c&lBloodbloom"
+    material: NETHERITE_SWORD
+    model: bloodbloom
+    rarity: Legendary
+    lore: "Every petal has a price."
+    glint: false
+    attack-damage: 8
+    attack-speed: 1.8
+    recipe:
+      WITHER_ROSE: 4
+      REDSTONE_BLOCK: 16
+    abilities:
+      primary: {name: "Siphon", type: DRAIN, description: "Steal health from a target.", enabled: true, damage: 6, radius: 0, range: 10, cooldown: 12, duration: 4, power: 1.5, effect: "", amplifier: 0, color: "FF3355", particle: CRIT, sound: "minecraft:entity.witch.drink"}
+      secondary: {name: "Crimson Ring", type: NOVA, description: "A burst of bleeding thorns.", enabled: true, damage: 4, radius: 4, range: 0, cooldown: 14, duration: 4, power: 1.5, effect: "wither", amplifier: 0, color: "FF3355", particle: CRIT, sound: "minecraft:entity.player.attack.sweep"}
+  starwell:
+    name: "&d&lStarwell Staff"
+    material: BLAZE_ROD
+    model: starwell
+    rarity: Mythic
+    lore: "A little sky, bottled."
+    glint: false
+    attack-damage: 5
+    attack-speed: 1.6
+    recipe:
+      AMETHYST_SHARD: 48
+      NETHER_STAR: 1
+    abilities:
+      primary: {name: "Starfall Beam", type: BEAM, description: "A long ray of starlight.", enabled: true, damage: 8, radius: 0, range: 26, cooldown: 9, duration: 4, power: 1.5, effect: "levitation", amplifier: 0, color: "FF7AE0", particle: END_ROD, sound: "minecraft:block.beacon.power_select"}
+      secondary: {name: "Gravity Well", type: PULL, description: "Collapse space around you.", enabled: true, damage: 4, radius: 10, range: 0, cooldown: 22, duration: 4, power: 1.5, effect: "slowness", amplifier: 0, color: "FF7AE0", particle: END_ROD, sound: "minecraft:block.beacon.deactivate"}
+  warden_cleaver:
+    name: "&3&lDeepcall Cleaver"
+    material: NETHERITE_AXE
+    model: warden_cleaver
+    rarity: Legendary
+    lore: "Something below answers."
+    glint: false
+    attack-damage: 10
+    attack-speed: 1.0
+    recipe:
+      SCULK_CATALYST: 4
+      ECHO_SHARD: 8
+    abilities:
+      primary: {name: "Sonic Rend", type: BEAM, description: "A piercing shriek.", enabled: true, damage: 9, radius: 0, range: 16, cooldown: 16, duration: 4, power: 1.5, effect: "darkness", amplifier: 0, color: "24D6C4", particle: SCULK_SOUL, sound: "minecraft:entity.warden.sonic_boom"}
+      secondary: {name: "Abyss Ward", type: BARRIER, description: "Wrap yourself in the deep.", enabled: true, damage: 0, radius: 0, range: 0, cooldown: 35, duration: 6, power: 2, effect: "", amplifier: 0, color: "24D6C4", particle: SCULK_SOUL, sound: "minecraft:block.sculk_shrieker.shriek"}
